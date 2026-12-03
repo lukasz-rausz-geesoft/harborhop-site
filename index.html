@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f2e6">
+  <title>Harbor Hop · A rope-swinging courier adventure</title>
+  <meta name="description" content="Meet Neri, a courier who takes the high route. Watch the Harbor Hop trailer and open postcards from five painted worlds in this cozy adventure for iPhone, iPhone Duo, and iPad.">
+  <meta property="og:title" content="Harbor Hop · A rope-swinging courier adventure">
+  <meta property="og:description" content="Swing through five painted worlds with a satchel full of deliveries.">
+  <meta property="og:image" content="https://harborhop.geesoft.eu/assets/world-harbor.webp">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/webp" href="assets/harbor-icon.webp">
+  <link rel="preload" as="image" href="assets/harbor-hero.webp" fetchpriority="high">
+  <link rel="stylesheet" href="type.css">
+  <link rel="stylesheet" href="site.css?v=455a5443fdab">
+  <script src="postcards-data.js?v=ddc919867227" defer></script>
+  <script src="site.js?v=fb07e53727f2" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="nav-inner">
+      <a class="brand" href="#main" aria-label="Harbor Hop home"><img src="assets/recipe-card.webp" alt="" width="44" height="44"><span>Harbor Hop</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#worlds">The worlds</a><a href="#play">How to play</a><a class="nav-support" href="support/index.html">Support</a>
+      </nav>
+      <a class="info-link" href="#game-info">Game info</a>
+      <button id="music-toggle" class="sound-control" type="button" aria-label="Harbor theme" title="Play Harbor theme" aria-pressed="false" hidden><i class="sound-bars" aria-hidden="true"><b></b><b></b><b></b><b></b></i></button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="harbor-view" aria-hidden="true">
+        <div class="hero-scenery">
+          <img src="assets/harbor-hero.webp" alt="" fetchpriority="high">
+          <img src="assets/harbor-hero.webp" alt="">
+          <img src="assets/harbor-hero.webp" alt="">
+        </div>
+      </div>
+      <div class="hero-shade"></div>
+      <div class="swing-space" aria-hidden="true"><img class="courier" src="assets/neri-swing.webp" alt=""></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="platform"><span class="platform-line"></span> For iPhone, iPhone Duo &amp; iPad</p>
+          <h1 id="hero-title"><span>Special</span> <span>delivery.</span></h1>
+          <p class="intro">Swing over the rooftops as Neri, a harbor courier with a satchel full of parcels and neighbors waiting on the quay.</p>
+          <div class="hero-actions">
+            <a class="trailer-button" data-trailer href="assets/harbor-hop-trailer.mp4?v=ef4bde383b04"><i class="play-icon" aria-hidden="true"></i>Watch the trailer</a>
+            <a class="world-link" href="#worlds">Explore the worlds</a>
+          </div>
+        </div>
+        <audio id="theme" preload="none" loop src="assets/harbor-theme.m4a"></audio>
+        <span class="visually-hidden" id="sound-status" role="status"></span>
+      </div>
+      <button class="scene-motion" type="button" aria-label="Pause harbor animation" title="Pause harbor animation" hidden><span aria-hidden="true"></span></button>
+    </section>
+    <section class="worlds paper-section" id="worlds" aria-labelledby="worlds-title">
+      <div class="section-head">
+        <div><h2 id="worlds-title">Postcards from the route</h2><p>Five worlds, fifteen districts, sixty routes. Choose a world to see what’s in Neri’s mailbag.</p></div>
+        <div class="rack-controls" hidden>
+          <button id="rack-prev" class="circle-control" type="button" aria-label="Previous postcards" aria-controls="rack"><i class="chevron prev"></i></button>
+          <button id="rack-next" class="circle-control" type="button" aria-label="Next postcards" aria-controls="rack"><i class="chevron"></i></button>
+        </div>
+      </div>
+      <ul class="rack" id="rack">
+        <li>
+          <button class="postcard" data-world="harbor" aria-haspopup="dialog" aria-label="Explore The Harbor postcards">
+            <span class="postcard-art"><img src="assets/world-harbor.webp" loading="lazy" alt=""><span class="postcard-greeting">Greetings from</span><strong>The Harbor</strong></span>
+            <span class="postcard-caption"><span>Ride the ferry past the working docks.</span><i class="postage" aria-hidden="true"><i class="stamp-art"></i></i></span>
+          </button>
+        </li>
+        <li>
+          <button class="postcard" data-world="clairmont" aria-haspopup="dialog" aria-label="Explore Clairmont postcards">
+            <span class="postcard-art"><img src="assets/world-clairmont.webp" loading="lazy" alt=""><span class="postcard-greeting">Greetings from</span><strong>Clairmont</strong></span>
+            <span class="postcard-caption"><span>Swing between turning mill sails.</span><i class="postage" aria-hidden="true"><i class="stamp-art"></i></i></span>
+          </button>
+        </li>
+        <li>
+          <button class="postcard" data-world="saltmere" aria-haspopup="dialog" aria-label="Explore Saltmere postcards">
+            <span class="postcard-art"><img src="assets/world-saltmere.webp" loading="lazy" alt=""><span class="postcard-greeting">Greetings from</span><strong>Saltmere</strong></span>
+            <span class="postcard-caption"><span>Catch a kite above the sailmakers’ yard.</span><i class="postage" aria-hidden="true"><i class="stamp-art"></i></i></span>
+          </button>
+        </li>
+        <li>
+          <button class="postcard" data-world="alderfen" aria-haspopup="dialog" aria-label="Explore Alderfen postcards">
+            <span class="postcard-art"><img src="assets/world-alderfen.webp" loading="lazy" alt=""><span class="postcard-greeting">Greetings from</span><strong>Alderfen</strong></span>
+            <span class="postcard-caption"><span>Ride the bending boughs of the orchard.</span><i class="postage" aria-hidden="true"><i class="stamp-art"></i></i></span>
+          </button>
+        </li>
+        <li>
+          <button class="postcard" data-world="brumefell" aria-haspopup="dialog" aria-label="Explore Brumefell postcards">
+            <span class="postcard-art"><img src="assets/world-brumefell.webp" loading="lazy" alt=""><span class="postcard-greeting">Greetings from</span><strong>Brumefell</strong></span>
+            <span class="postcard-caption"><span>Trade height on the snowy ridge lifts.</span><i class="postage" aria-hidden="true"><i class="stamp-art"></i></i></span>
+          </button>
+        </li>
+      </ul>
+    </section>
+    <section class="field-guide" id="play" aria-labelledby="play-title">
+      <div class="guide-inner">
+        <figure class="game-frame"><img src="assets/first-bread.webp" width="1100" height="774" loading="lazy" alt="Neri swings from a brass ring above Mara’s doorstep on the First Bread route."><figcaption>First Bread <span>Old Quay, The Harbor</span></figcaption></figure>
+        <div class="guide-copy">
+          <h2 id="play-title">How to play</h2>
+          <dl>
+            <dt>Catch your swing</dt><dd>Tap to let go of your rope. Tap again in flight to catch the next highlighted ring.</dd>
+            <dt>Send a little kindness</dt><dd>Hold Throw and slide to adjust the power. Release to send your parcel toward a waiting neighbor.</dd>
+            <dt>Make it home</dt><dd>Once every parcel has arrived, land on the lit courier dock. Take your time. Supper can wait.</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+    <section class="game-info paper-section" id="game-info" aria-labelledby="info-title">
+      <div class="info-inner">
+        <img class="game-icon" src="assets/harbor-icon.webp" alt="" width="120" height="120" loading="lazy">
+        <div><h2 id="info-title">Harbor Hop</h2><p>Play on iPhone, iPhone Duo, and iPad with iOS or iPadOS 18.0 or later. Unfold iPhone Duo to play in landscape. One purchase includes the entire game.</p></div>
+      </div>
+      <dl class="game-facts">
+        <div><dt>Inside the satchel</dt><dd>60 campaign routes, 60 journal challenges, and an unlockable endless run in each world.</dd></div>
+        <div><dt>Off the grid</dt><dd>Play campaign routes and endless runs offline. iCloud sync and Game Center rankings use an internet connection.</dd></div>
+        <div><dt>Yours to keep</dt><dd>Earn outfits, ropes, and keepsakes through play. No ads, in-app purchases, or subscriptions.</dd></div>
+      </dl>
+    </section>
+  </main>
+  <footer><div class="footer-inner"><a class="brand" href="#main"><img src="assets/recipe-card.webp" width="38" height="38" alt="">Harbor Hop</a><nav aria-label="Footer"><a href="mailto:contact@geesoft.eu">Geesoft</a><a href="support/index.html">Support</a><a href="privacy/index.html">Privacy policy</a></nav></div></footer>
+  <dialog id="trailer-dialog" class="film-dialog" aria-labelledby="film-title">
+    <div class="dialog-bar"><h2 id="film-title" class="visually-hidden">Harbor Hop · Gameplay trailer</h2><button type="button" class="close-dialog" aria-label="Close trailer" autofocus>×</button></div>
+    <video controls playsinline preload="none" width="1280" height="720" aria-label="Harbor Hop gameplay trailer" aria-describedby="film-description"
+      src="assets/harbor-hop-trailer.mp4?v=ef4bde383b04" data-landscape-poster="assets/harbor-hop-trailer-poster.webp?v=0302eb07c0a1"
+      data-portrait="assets/harbor-hop-trailer-portrait.mp4?v=28d79afa469e" data-portrait-poster="assets/harbor-hop-trailer-portrait-poster.webp?v=7a22b7289291"></video>
+    <p id="film-description" class="visually-hidden">Neri swings from ring to ring and delivers bread to Mara. After riding a ferry to a pole on shore, Neri leaps from a traveling kite to the next ring. In Brumefell, a counterweight raises a receiving platform and opens its hinged cover for a parcel.</p>
+    <p class="film-alt"><a href="assets/harbor-hop-trailer.mp4?v=ef4bde383b04">Open the video file</a></p>
+  </dialog>
+  <dialog id="letter-dialog" class="letter-dialog" aria-labelledby="letter-title">
+    <header class="mail-header">
+      <h2 id="letter-title" tabindex="-1"></h2>
+      <button type="button" class="close-dialog" aria-label="Close postcards" autofocus>×</button>
+    </header>
+    <div id="district-stops" class="district-stops" role="group" aria-label="Choose a district"></div>
+    <div class="mail-layout">
+      <div class="mail-card">
+        <figure class="mail-picture" hidden>
+          <img id="letter-image" alt="">
+          <figcaption>
+            <div><strong id="picture-district"></strong><span id="picture-caption" aria-live="polite"></span></div>
+            <button type="button" id="picture-next" aria-label="Next illustrated scene"><span></span><i class="chevron" aria-hidden="true"></i></button>
+          </figcaption>
+        </figure>
+        <article class="mail-back" aria-label="Message side">
+          <div class="mail-mast"><span>Post Card</span><div class="post-office" aria-hidden="true"><i class="postage"><i class="stamp-art"></i></i><i class="cancellation"><span id="postmark-place"></span></i></div></div>
+          <div class="mail-columns">
+            <div class="correspondence"><p>Dear Neri,</p><blockquote><p id="letter-note"></p><cite id="letter-from"></cite></blockquote></div>
+            <div class="mail-address"><span>Deliver to</span><p>Neri</p><p>The courier dock</p><p>The Harbor</p></div>
+          </div>
+        </article>
+        <button type="button" id="turn-postcard">See picture side</button>
+      </div>
+      <section class="route-desk" aria-label="Delivery route">
+        <label for="route-choice">Delivery route</label>
+        <div class="route-picker"><select id="route-choice"></select></div>
+        <p id="route-challenge"></p>
+        <p id="letter-request"></p>
+        <div class="keepsake-detail"><i class="stamp-art" aria-hidden="true"></i><div><span>Keepsake from this stop</span><p id="letter-keepsake"></p></div></div>
+      </section>
+    </div>
+    <footer class="mail-footer">
+      <button type="button" id="prev-letter" class="mail-step" aria-label="Previous delivery"><i class="chevron prev" aria-hidden="true"></i> Previous</button>
+      <p id="mail-position" aria-live="polite" aria-atomic="true"><span id="current-route-name" class="visually-hidden"></span><span id="current-route-position"></span></p>
+      <button type="button" id="next-letter" class="mail-step" aria-label="Next delivery">Next <i class="chevron" aria-hidden="true"></i></button>
+    </footer>
+  </dialog>
+</body>
+</html>
